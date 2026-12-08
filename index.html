@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Newton Adhikari | Full Stack Web Developer</title>
+  <meta name="description" content="Personal portfolio of Newton Adhikari — Full Stack Web Developer working with HTML, CSS, JavaScript, React and Next.js." />
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript>
+    <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- ================= HEADER / NAVIGATION ================= -->
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="logo">Newton-Adhikari</a>
+       <!-- Navigation links -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-hello">Hi, I'm</p>
+          <h1 class="hero-name">Newton Adhikari</h1>
+          <p class="hero-role">Full Stack Web Developer</p>
+
+          <p class="hero-intro">
+            I build clean, responsive websites and web applications
+            with HTML, CSS, JavaScript, React and Next.js.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://github.com/newtonadhikari27" target="_blank" rel="noopener">
+              <img src="assets/github.svg" alt="" /> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/newton-adhikari" target="_blank" rel="noopener">
+              <img src="assets/linkedin.svg" alt="" /> LinkedIn
+            </a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="avatar">
+            <img src="assets/profile.png" alt="Profile photo placeholder" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME ================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A short introduction — edit this text to tell your own story.</p>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm Newton Adhikari, a Full Stack Web Developer who enjoys turning ideas
+              into clean, working websites. I like simple layouts, readable code and
+              interfaces that work well on every screen size.
+            </p>
+            <p>
+              On the front end I work with HTML, CSS, JavaScript and React, and I use
+              Next.js to build fast, modern React applications. I also use Git and
+              GitHub for version control and collaboration.
+            </p>
+            <p>
+              My goal is to join a development team where I can contribute to real
+              projects, learn from experienced developers and keep improving every day.
+            </p>
+          </div>
+
+          <!-- Quick facts card -->
+          <!-- TODO: replace the two bracketed values below -->
+          <ul class="about-facts reveal">
+            <li><strong>Name:</strong> Newton Adhikari</li>
+            <li><strong>Role:</strong> Full Stack Web Developer</li>
+            <li><strong>Location:</strong> Hyderabad, India </li>
+            <li><strong>Email:</strong> newtonadhikari27@gmail.com </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. EDUCATION (TIMELINE) ================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">My academic background, shown as a timeline.</p>
+
+        <!-- TODO: replace BOTH entries below with your real schools, years and details -->
+        <div class="timeline">
+          <!-- Timeline entry 1 (placeholder) -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2023 – Present</span>
+              <h3> Bachelor of Technology</h3>
+              <p class="timeline-place">Guru Nanak Institute of Technology</p>
+              <p>
+                Studied in Computer Science and Engineering. Currently pursuing with 9.2 CGPA.
+              </p>
+              <p class="timeline-place">Affiliated to JNTU Hyderabad, Telangana, India</p>
+            </div>
+          </div>
+
+          <!-- Timeline entry 2 (placeholder) -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date">2021 – 2022</span>
+              <h3>Intermediate</h3>
+              <p class="timeline-place">Caspian Valley Higher Secondary School</p>
+              <p>
+                Studied Science stream with Physics, Chemistry, Mathematics and Biology. Completed with 91% aggregate marks.
+              </p>
+              <location class="timeline-place">Affiliated to National Examination Board, Kathmandu, Nepal</location>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. TECHNICAL SKILLS ================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">The technologies I work with.</p>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/html.svg" alt="HTML5 icon" /></div>
+            <h3>HTML5</h3>
+            <p>Semantic, accessible page structure.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/css.svg" alt="CSS3 icon" /></div>
+            <h3>CSS3</h3>
+            <p>Responsive layouts with Flexbox and Grid.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/js.svg" alt="JavaScript icon" /></div>
+            <h3>JavaScript</h3>
+            <p>DOM manipulation and interactive features.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/react.svg" alt="React icon" /></div>
+            <h3>React.js</h3>
+            <p>Building user interfaces with components.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/next-js.svg" alt="Next.js icon" /></div>
+            <h3>Next.js</h3>
+            <p>Routing and rendering for React apps.</p>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon"><img src="assets/github.svg" alt="Git icon" /></div>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and code collaboration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROJECTS (PLACEHOLDERS) ================= -->
+    
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <p class="section-subtitle">Some of the things I've built and researched.</p>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+        <div class="project-body">
+          <span class="badge">AI / Machine Learning</span>
+          <h3>Multi-Agent AI Supply Chain Management</h3>
+          <p>
+            An intelligent supply chain system using multi-agent
+            reinforcement learning to optimize inventory, logistics,
+            manufacturing, and distribution.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li>
+            <li>PyTorch</li>
+            <li>MARL</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/NewtonAdhikari"
+               class="btn btn-small btn-primary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-body">
+          <span class="badge">Research / Deep Learning</span>
+          <h3>Decision-Calibrated Probabilistic Learning</h3>
+          <p>
+            A research framework focused on improving probability
+            calibration and reducing decision-making risks in
+            cost-sensitive machine learning.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li>
+            <li>PyTorch</li>
+            <li>Machine Learning</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/NewtonAdhikari"
+               class="btn btn-small btn-primary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-body">
+          <span class="badge">Web Development</span>
+          <h3>GPS Tracking System</h3>
+          <p>
+            A GPS-based application designed to track geographical
+            locations and provide location monitoring functionality.
+          </p>
+          <ul class="project-tags">
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>MySQL</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/NewtonAdhikari/GPS-TRACKER"
+               class="btn btn-small btn-primary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-body">
+          <span class="badge">Generative AI</span>
+          <h3>Autonomous AI YouTube Shorts Generator</h3>
+          <p>
+            An AI-powered automation system designed to generate
+            storytelling videos and streamline YouTube Shorts production.
+          </p>
+          <ul class="project-tags">
+            <li>Python</li>
+            <li>Generative AI</li>
+            <li>LLMs</li>
+            <li>Automation</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/NewtonAdhikari"
+               class="btn btn-small btn-primary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- ================= 6. CONTACT ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Have a question or want to work together? Send me a message.</p>
+
+        <div class="contact-grid">
+          <!-- Direct contact details -->
+          <!-- TODO: replace all three placeholder links below -->
+          <div class="contact-info reveal">
+            <p>You can also reach me directly:</p>
+            <ul class="contact-list">
+              <li><strong>Email:</strong> <a href="mailto:newtonadhikari27@gmail.com">newtonadhikari27@gmail.com</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/newtonadhikari27" target="_blank" rel="noopener">https://github.com/newtonadhikari27</a></li>
+              <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/newton-adhikari" target="_blank" rel="noopener">linkedin.com/in/newton-adhikari</a></li>
+            </ul>
+          </div>
+
+          <!-- Demo contact form (validated with JavaScript — no backend) -->
+          <form id="contact-form" class="contact-form reveal" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" />
+              <small class="error-msg" id="name-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" />
+              <small class="error-msg" id="email-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message..."></textarea>
+              <small class="error-msg" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+
+            <!-- Shown after a valid submit. Honest: nothing is actually sent. -->
+            <p class="form-note" id="form-note" hidden>
+              Thanks! Your input looks valid — but this demo form has no backend,
+              so nothing was actually sent. Please email me directly instead.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Newton Adhikari. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+</body>
+</html>
